@@ -12,7 +12,7 @@ export default function Contact() {
                 </span>
             </h1>
         </div>
-      <div className="mx-auto grid grid-cols-1 md:grid-cols-2 gap-12">
+      <div className="mx-auto grid grid-cols-1   md:grid-cols-2 gap-12">
         
        
         <form className="bg-[#111] p-8 rounded-2xl border border-gray-800 ">
